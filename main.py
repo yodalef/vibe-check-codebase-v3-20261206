@@ -1,6 +1,7 @@
-# Entry for make.fun: Vibe Check — Describe Your Codebase's Vibe (revision).
+# Entry for make.fun: Vibe Check (revision).
 # Writes one vibe line to the output entry file.
 # Concrete beats abstract: one named function, one number, one person who left.
+# Every codebase has a doEverything(); the vibe is in admitting it out loud.
 
 import os
 
